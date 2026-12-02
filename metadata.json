@@ -1,0 +1,6 @@
+{
+  "name": "Learn Your Way — Discover Anatomy Your Way",
+  "description": "A 60-second interactive video and hands-on anatomy learning experience reimagining textbooks with AI-powered Immersive Text, interactive Mindmaps, and Audio Lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
